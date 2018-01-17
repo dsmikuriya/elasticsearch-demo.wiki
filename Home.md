@@ -19,6 +19,17 @@ npm start
 wget http://xxxxxxxxxxxxxxxx/elasticsearch-5.6.5.tar.gz
 tar -xvzf elasticsearch-5.6.5.tar.gz
 cd elasticsearch-5.6.5
+```
+
+```
+vi config/elasticsearch.yml
+
+// 以下２行を追加し保存
+http.cors.allow-origin: "*"
+http.cors.enabled: true
+```
+
+```
 bin/elasticsearch-plugin install analysis-kuromoji
 bin/elasticsearch
 ```
